@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Codificação para acentos e caracteres latinos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sobre | Espaço Quédma Amaral</title>
+
+    <!-- Ícone da aba do navegador -->
+    <link rel="icon" type="image/jpeg" href="img/logo-quedma.jpeg">
+
+    <!-- Fonte externa (Google Fonts) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;700&display=swap">
+
+    <!-- Bootstrap (arquivo baixado, na pasta css) e CSS próprio -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+  </head>
+  <body>
+    <div class="pagina">
+      <header>
+        <!-- Navbar do Bootstrap com Button Group -->
+        <nav class="navbar navbar-expand-lg bg-black" data-bs-theme="dark">
+          <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+              <img class="logo-nav" src="img/logo-quedma.jpeg" alt="Espaço Quédma Amaral">
+            </a>
+
+            <!-- Botão hambúrguer (tablets e celulares) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+              <div class="btn-group nav-botoes" role="group" aria-label="Menu principal">
+                <a class="btn btn-outline-light" href="index.html">Início</a>
+                <a class="btn btn-outline-light" href="servicos.html">Serviços</a>
+                <a class="btn btn-outline-light" href="aulas.html">Aulas</a>
+                <a class="btn btn-outline-light" href="galeria.html">Galeria</a>
+                <a class="btn btn-light active" href="sobre.html" aria-current="page">Sobre</a>
+                <a class="btn btn-outline-light" href="contato.html">Contato</a>
+                <!-- Dropdown do Bootstrap dentro do Button Group -->
+                <div class="btn-group" role="group">
+                  <button type="button" class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Mais</button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><h6 class="dropdown-header">Início</h6></li>
+                    <li><a class="dropdown-item" href="index.html#promocao">Promoção</a></li>
+                    <li><a class="dropdown-item" href="index.html#beneficios">Benefícios</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><h6 class="dropdown-header">Aulas</h6></li>
+                    <li><a class="dropdown-item" href="aulas.html#horarios">Horários</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#video">Vídeo</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#calculadora">Calculadora</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Sobre o espaço</h1>
+
+        <!-- Grid System do Bootstrap: duas colunas no computador, uma no celular -->
+        <section>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <h2>Quem somos</h2>
+              <p class="justificado">
+                O Espaço Quédma Amaral oferece
+                <abbr data-bs-toggle="tooltip" data-bs-title="Método de exercícios criado por Joseph Pilates">pilates</abbr>,
+                fisioterapia e estética em Rio Branco, Acre, com atendimento próximo e
+                <em>acompanhamento individual</em>.
+              </p>
+              <p class="justificado">
+                O trabalho busca melhorar a postura, a respiração e o fortalecimento do
+                <abbr data-bs-toggle="tooltip" data-bs-title="Músculos do centro do corpo: abdômen, lombar e quadril">core</abbr>.
+              </p>
+              <p class="aviso">Passe o mouse sobre as palavras sublinhadas.</p>
+            </div>
+
+            <div class="col-lg-6">
+              <h2>Como é uma aula de pilates</h2>
+              <p>Exemplo ilustrativo de como o tempo de uma aula pode ser dividido:</p>
+              <!-- Barras de progresso com rótulos -->
+          <div class="progress progress-rotulo mb-3" role="progressbar" aria-label="Aquecimento" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped progress-bar-animated w-25 bg-success">Aquecimento: 25%</div>
+          </div>
+          <div class="progress progress-rotulo mb-3" role="progressbar" aria-label="Exercícios principais" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar w-50 bg-dark">Exercícios principais: 50%</div>
+          </div>
+          <div class="progress progress-rotulo mb-3" role="progressbar" aria-label="Alongamento" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar w-25 bg-secondary">Alongamento: 25%</div>
+          </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Rodapé -->
+      <footer>
+        <p>&copy; 2026 Espaço Quédma Amaral. Rio Branco, Acre.</p>
+        <button type="button" id="btnContraste">Alto contraste</button>
+      </footer>
+    </div>
+
+    <!-- Popper (necessário para dropdown e tooltip), Bootstrap e script próprio -->
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

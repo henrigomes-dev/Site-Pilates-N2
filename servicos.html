@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Codificação para acentos e caracteres latinos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Serviços | Espaço Quédma Amaral</title>
+
+    <!-- Ícone da aba do navegador -->
+    <link rel="icon" type="image/jpeg" href="img/logo-quedma.jpeg">
+
+    <!-- Fonte externa (Google Fonts) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;700&display=swap">
+
+    <!-- Bootstrap (arquivo baixado, na pasta css) e CSS próprio -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+  </head>
+  <body>
+    <div class="pagina">
+      <header>
+        <!-- Navbar do Bootstrap com Button Group -->
+        <nav class="navbar navbar-expand-lg bg-black" data-bs-theme="dark">
+          <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+              <img class="logo-nav" src="img/logo-quedma.jpeg" alt="Espaço Quédma Amaral">
+            </a>
+
+            <!-- Botão hambúrguer (tablets e celulares) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+              <div class="btn-group nav-botoes" role="group" aria-label="Menu principal">
+                <a class="btn btn-outline-light" href="index.html">Início</a>
+                <a class="btn btn-light active" href="servicos.html" aria-current="page">Serviços</a>
+                <a class="btn btn-outline-light" href="aulas.html">Aulas</a>
+                <a class="btn btn-outline-light" href="galeria.html">Galeria</a>
+                <a class="btn btn-outline-light" href="sobre.html">Sobre</a>
+                <a class="btn btn-outline-light" href="contato.html">Contato</a>
+                <!-- Dropdown do Bootstrap dentro do Button Group -->
+                <div class="btn-group" role="group">
+                  <button type="button" class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Mais</button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><h6 class="dropdown-header">Início</h6></li>
+                    <li><a class="dropdown-item" href="index.html#promocao">Promoção</a></li>
+                    <li><a class="dropdown-item" href="index.html#beneficios">Benefícios</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><h6 class="dropdown-header">Aulas</h6></li>
+                    <li><a class="dropdown-item" href="aulas.html#horarios">Horários</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#video">Vídeo</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#calculadora">Calculadora</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Cuidado completo para você</h1>
+        <p class="lead">Fisioterapia, pilates e estética no mesmo espaço, em Rio Branco, Acre.</p>
+
+        <!-- Cards do Bootstrap organizados no Grid System (linhas e colunas) -->
+        <section>
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col" id="fisioterapia">
+              <article class="card h-100">
+                <div class="card-header bg-dark text-white">Fisioterapia</div>
+                <div class="card-body">
+                  <h2 class="h5 card-title">Avaliação e tratamento</h2>
+                  <p class="card-text">Atendimento com acompanhamento profissional para cuidar da dor, da postura e da recuperação.</p>
+                </div>
+                <div class="card-footer bg-white">
+                  <span data-bs-toggle="tooltip" data-bs-title="Escolha este serviço e agende pelo WhatsApp">
+                    <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-servico="Fisioterapia">Agendar</button>
+                  </span>
+                </div>
+              </article>
+            </div>
+
+            <div class="col" id="pilates">
+              <article class="card h-100">
+                <div class="card-header bg-dark text-white">Pilates</div>
+                <div class="card-body">
+                  <h2 class="h5 card-title">Força, alongamento e postura</h2>
+                  <p class="card-text">Aulas com acompanhamento individual para trabalhar respiração, flexibilidade e controle do corpo.</p>
+                </div>
+                <div class="card-footer bg-white">
+                  <span data-bs-toggle="tooltip" data-bs-title="Escolha este serviço e agende pelo WhatsApp">
+                    <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-servico="Pilates">Agendar</button>
+                  </span>
+                </div>
+              </article>
+            </div>
+
+            <div class="col" id="limpeza-de-pele">
+              <article class="card h-100">
+                <div class="card-header bg-dark text-white">Limpeza de pele</div>
+                <div class="card-body">
+                  <h2 class="h5 card-title">Cuidado facial</h2>
+                  <p class="card-text">Procedimento estético para renovar e hidratar a pele, com a equipe do espaço.</p>
+                </div>
+                <div class="card-footer bg-white">
+                  <span data-bs-toggle="tooltip" data-bs-title="Escolha este serviço e agende pelo WhatsApp">
+                    <button type="button" class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-servico="Limpeza de pele">Agendar</button>
+                  </span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="text-center">
+          <p>Prefere falar com a gente primeiro?</p>
+          <!-- Botão que abre a janela modal -->
+          <button type="button" class="btn btn-lg btn-success" data-bs-toggle="modal" data-bs-target="#modalAgendar">Agendar pelo WhatsApp</button>
+        </section>
+      </main>
+
+      <!-- Janela modal do Bootstrap -->
+      <div class="modal fade" id="modalAgendar" tabindex="-1" aria-labelledby="tituloModal" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="tituloModal">Agende pelo WhatsApp</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+              <label class="form-label" for="nomeModal">Seu nome</label>
+              <input type="text" class="form-control" id="nomeModal" name="nomeModal">
+
+              <label class="form-label mt-3" for="servicoModal">Serviço</label>
+              <select class="form-select" id="servicoModal" name="servicoModal">
+                <option>Fisioterapia</option>
+                <option>Pilates</option>
+                <option>Limpeza de pele</option>
+              </select>
+              <p class="text-danger mt-2 mb-0" id="erroModal"></p>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+              <button type="button" class="btn btn-success" id="btnEnviarModal">Abrir WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rodapé -->
+      <footer>
+        <p>&copy; 2026 Espaço Quédma Amaral. Rio Branco, Acre.</p>
+        <button type="button" id="btnContraste">Alto contraste</button>
+      </footer>
+    </div>
+
+    <!-- Popper (necessário para dropdown e tooltip), Bootstrap e script próprio -->
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

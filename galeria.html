@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Codificação para acentos e caracteres latinos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galeria | Espaço Quédma Amaral</title>
+
+    <!-- Ícone da aba do navegador -->
+    <link rel="icon" type="image/jpeg" href="img/logo-quedma.jpeg">
+
+    <!-- Fonte externa (Google Fonts) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;700&display=swap">
+
+    <!-- Bootstrap (arquivo baixado, na pasta css) e CSS próprio -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+  </head>
+  <body>
+    <div class="pagina">
+      <header>
+        <!-- Navbar do Bootstrap com Button Group -->
+        <nav class="navbar navbar-expand-lg bg-black" data-bs-theme="dark">
+          <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+              <img class="logo-nav" src="img/logo-quedma.jpeg" alt="Espaço Quédma Amaral">
+            </a>
+
+            <!-- Botão hambúrguer (tablets e celulares) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+              <div class="btn-group nav-botoes" role="group" aria-label="Menu principal">
+                <a class="btn btn-outline-light" href="index.html">Início</a>
+                <a class="btn btn-outline-light" href="servicos.html">Serviços</a>
+                <a class="btn btn-outline-light" href="aulas.html">Aulas</a>
+                <a class="btn btn-light active" href="galeria.html" aria-current="page">Galeria</a>
+                <a class="btn btn-outline-light" href="sobre.html">Sobre</a>
+                <a class="btn btn-outline-light" href="contato.html">Contato</a>
+                <!-- Dropdown do Bootstrap dentro do Button Group -->
+                <div class="btn-group" role="group">
+                  <button type="button" class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Mais</button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><h6 class="dropdown-header">Início</h6></li>
+                    <li><a class="dropdown-item" href="index.html#promocao">Promoção</a></li>
+                    <li><a class="dropdown-item" href="index.html#beneficios">Benefícios</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><h6 class="dropdown-header">Aulas</h6></li>
+                    <li><a class="dropdown-item" href="aulas.html#horarios">Horários</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#video">Vídeo</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#calculadora">Calculadora</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Galeria do espaço</h1>
+        <p class="lead">Conheça o Espaço Quédma Amaral por fotos.</p>
+
+        <!-- Carrossel do Bootstrap com indicadores e botões anterior/próximo -->
+        <section>
+          <div id="carrosselEspaco" class="carousel slide bg-black rounded" data-bs-ride="carousel" aria-label="Fotos do espaço">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carrosselEspaco" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
+              <button type="button" data-bs-target="#carrosselEspaco" data-bs-slide-to="1" aria-label="Foto 2"></button>
+              <button type="button" data-bs-target="#carrosselEspaco" data-bs-slide-to="2" aria-label="Foto 3"></button>
+              <button type="button" data-bs-target="#carrosselEspaco" data-bs-slide-to="3" aria-label="Foto 4"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img class="d-block w-100 carrossel-img" src="img/galeria-1-logo.jpeg" alt="Logotipo do Espaço Quédma Amaral">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100 carrossel-img" src="img/galeria-2-boas-vindas.jpeg" alt="Fachada do Espaço Quédma Amaral com a mensagem de boas-vindas">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100 carrossel-img" src="img/galeria-3-aniversario.jpeg" alt="Montagem de aniversário de 11 anos do Espaço Quédma Amaral">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100 carrossel-img" src="img/galeria-4-conheca-o-espaco.jpeg" alt="Vem conhecer o espaço: alunas e profissionais com aparelhos de pilates">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrosselEspaco" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Foto anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrosselEspaco" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Próxima foto</span>
+            </button>
+          </div>
+        </section>
+
+        <section>
+          <div class="row g-3 align-items-center">
+            <div class="col-md-8">
+              <p class="justificado mb-0">Use as setas ou os pontinhos para passar as fotos: a logo, a mensagem de boas-vindas, o aniversário de 11 anos e o convite para conhecer o espaço.</p>
+            </div>
+            <div class="col-md-4 text-md-end">
+              <a class="btn btn-dark" href="servicos.html">Ver serviços</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Rodapé -->
+      <footer>
+        <p>&copy; 2026 Espaço Quédma Amaral. Rio Branco, Acre.</p>
+        <button type="button" id="btnContraste">Alto contraste</button>
+      </footer>
+    </div>
+
+    <!-- Popper (necessário para dropdown e tooltip), Bootstrap e script próprio -->
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

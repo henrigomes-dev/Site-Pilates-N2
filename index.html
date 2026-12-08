@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Codificação para acentos e caracteres latinos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Início | Espaço Quédma Amaral</title>
+
+    <!-- Ícone da aba do navegador -->
+    <link rel="icon" type="image/jpeg" href="img/logo-quedma.jpeg">
+
+    <!-- Fonte externa (Google Fonts) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;700&display=swap">
+
+    <!-- Bootstrap (arquivo baixado, na pasta css) e CSS próprio -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+  </head>
+  <body>
+    <div class="pagina">
+      <header>
+        <!-- Navbar do Bootstrap com Button Group -->
+        <nav class="navbar navbar-expand-lg bg-black" data-bs-theme="dark">
+          <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+              <img class="logo-nav" src="img/logo-quedma.jpeg" alt="Espaço Quédma Amaral">
+            </a>
+
+            <!-- Botão hambúrguer (tablets e celulares) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+              <div class="btn-group nav-botoes" role="group" aria-label="Menu principal">
+                <a class="btn btn-light active" href="index.html" aria-current="page">Início</a>
+                <a class="btn btn-outline-light" href="servicos.html">Serviços</a>
+                <a class="btn btn-outline-light" href="aulas.html">Aulas</a>
+                <a class="btn btn-outline-light" href="galeria.html">Galeria</a>
+                <a class="btn btn-outline-light" href="sobre.html">Sobre</a>
+                <a class="btn btn-outline-light" href="contato.html">Contato</a>
+                <!-- Dropdown do Bootstrap dentro do Button Group -->
+                <div class="btn-group" role="group">
+                  <button type="button" class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Mais</button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><h6 class="dropdown-header">Início</h6></li>
+                    <li><a class="dropdown-item" href="index.html#promocao">Promoção</a></li>
+                    <li><a class="dropdown-item" href="index.html#beneficios">Benefícios</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><h6 class="dropdown-header">Aulas</h6></li>
+                    <li><a class="dropdown-item" href="aulas.html#horarios">Horários</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#video">Vídeo</a></li>
+                    <li><a class="dropdown-item" href="aulas.html#calculadora">Calculadora</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Abertura: saudação e logotipo lado a lado (CSS Grid) -->
+        <section class="hero">
+          <div>
+            <h1 id="saudacao">Respire, alongue, fortaleça.</h1>
+            <p class="destaque">Pilates para quem quer se mover sem dor.</p>
+            <div class="botao">
+              <a href="contato.html">Agendar aula experimental</a>
+            </div>
+          </div>
+          <img src="img/logo-quedma.jpeg" alt="Logotipo do Espaço Quédma Amaral">
+        </section>
+
+        <!-- Sobre o espaço: imagem com float -->
+        <section id="sobre">
+          <h2>Sobre o estúdio</h2>
+          <img class="foto-flutuante" src="img/fachada.jpeg" alt="Fachada do Espaço Quédma Amaral com a placa na entrada">
+          <p class="justificado">
+            O Espaço Quédma Amaral, em <strong>Rio Branco, Acre</strong>, nasceu para tornar o
+            <strong>Pilates</strong> acessível. As turmas são pequenas, com
+            <em>acompanhamento individual</em> e serviços de fisioterapia, pilates e limpeza de pele.
+          </p>
+          <p class="justificado">
+            O método trabalha respiração, postura e controle do corpo. Veja os
+            <a class="link-texto" href="#beneficios">benefícios</a> logo abaixo. Para conhecer a origem
+            do método,
+            <a class="link-texto" href="https://pt.wikipedia.org/wiki/Pilates" target="_blank" rel="noopener">leia sobre o Pilates na Wikipédia</a>.
+          </p>
+          <p class="aviso">Vagas limitadas por turma.</p>
+          <div class="limpar"></div>
+        </section>
+
+        <!-- Promoção: imagem e explicação (CSS Grid) -->
+        <section id="promocao">
+          <h2>Black Friday no Espaço Quédma Amaral</h2>
+          <div class="promo">
+            <img class="foto-promo" src="img/promocao-black-friday.jpeg" alt="Cartaz da Black Friday do Espaço Quédma Amaral: 20% de desconto em procedimentos estéticos, estética facial e corporal. Agende já pelo 68 99937-7011. Promoção válida até 30 de novembro.">
+            <div>
+              <p class="destaque">20% de desconto em procedimentos estéticos</p>
+              <p class="justificado">
+                A <strong>Black Friday</strong> do espaço vai <em>até o dia 30 de novembro</em>, com
+                bons descontos em procedimentos estéticos, estética facial e estética corporal. É a
+                hora de cuidar de você com a equipe do Espaço Quédma Amaral.
+              </p>
+              <p>Para agendar, chame no WhatsApp: <strong>(68) 99937-7011</strong></p>
+              <div class="botao">
+                <a href="https://wa.me/5568999377011" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+              </div>
+              <p class="aviso">Promoção válida até 30 de novembro.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria">
+          <h2>Conheça o espaço</h2>
+          <div class="galeria">
+            <img class="foto-galeria" src="img/espaco-equipe.jpeg" alt="Alunas e profissionais no Espaço Quédma Amaral, com aparelhos de pilates ao fundo">
+          </div>
+          <p class="text-center mt-3"><a class="link-texto" href="galeria.html">Ver mais fotos na galeria</a></p>
+        </section>
+
+        <!-- Benefícios: títulos, lista e cards -->
+        <section id="beneficios">
+          <h2>Benefícios</h2>
+          <h3>O que você ganha</h3>
+          <ul>
+            <li>Melhora da postura</li>
+            <li>Mais flexibilidade</li>
+            <li>Fortalecimento do core</li>
+            <li>Alívio de tensões nas costas</li>
+          </ul>
+
+          <h4>Nossos serviços</h4>
+          <!-- Grid System + Cards do Bootstrap -->
+          <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+              <article class="card h-100 border-success">
+                <div class="card-body">
+                  <h5 class="card-title">Fisioterapia</h5>
+                  <p class="card-text">Avaliação e tratamento com acompanhamento profissional.</p>
+                </div>
+                <div class="card-footer bg-white">
+                  <a class="btn btn-sm btn-outline-dark" href="servicos.html#fisioterapia" data-bs-toggle="tooltip" data-bs-title="Veja detalhes deste serviço">Saiba mais</a>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 border-success">
+                <div class="card-body">
+                  <h5 class="card-title">Pilates</h5>
+                  <p class="card-text">Aulas para fortalecer, alongar e melhorar a postura.</p>
+                </div>
+                <div class="card-footer bg-white">
+                  <a class="btn btn-sm btn-outline-dark" href="servicos.html#pilates" data-bs-toggle="tooltip" data-bs-title="Veja detalhes deste serviço">Saiba mais</a>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 border-success">
+                <div class="card-body">
+                  <h5 class="card-title">Limpeza de pele</h5>
+                  <p class="card-text">Cuidado facial para renovar e hidratar a pele.</p>
+                </div>
+                <div class="card-footer bg-white">
+                  <a class="btn btn-sm btn-outline-dark" href="servicos.html#limpeza-de-pele" data-bs-toggle="tooltip" data-bs-title="Veja detalhes deste serviço">Saiba mais</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="text-center mt-3"><a class="link-texto" href="servicos.html">Conheça todos os serviços</a></p>
+          <h6>Resultados variam de pessoa para pessoa.</h6>
+        </section>
+
+        <!-- Anúncio em iframe -->
+        <section>
+          <h2>Anúncio</h2>
+          <iframe class="anuncio" src="anuncio.html" title="Anúncio da Black Friday"></iframe>
+        </section>
+      </main>
+
+      <!-- Rodapé -->
+      <footer>
+        <p>&copy; 2026 Espaço Quédma Amaral. Rio Branco, Acre.</p>
+        <button type="button" id="btnContraste">Alto contraste</button>
+      </footer>
+    </div>
+
+    <!-- Popper (necessário para dropdown e tooltip), Bootstrap e script próprio -->
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
